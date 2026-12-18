@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/data/
+/results/
+/samples/
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.tmp
+.DS_Store
