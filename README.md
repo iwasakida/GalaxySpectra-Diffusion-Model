@@ -1,5 +1,7 @@
 # Galaxy spectrum diffusion model
 
+English · [日本語](README.ja.md)
+
 Train an unconditional diffusion model on one-dimensional galaxy spectra and generate new spectra on the same wavelength grid. The model uses a 1D U-Net and defaults to 4,000 wavelength bins.
 
 ## Install
